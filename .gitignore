@@ -15,6 +15,9 @@ env/
 # Large reference files (raw data, not needed for deployment)
 REFERENCES/
 
+# Planning/internal docs
+PovertyIncidencePlan.md
+
 # Processed files that can be regenerated
 processed_province.json
 
